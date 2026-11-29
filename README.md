@@ -148,27 +148,12 @@ An intelligent computer vision platform for detecting, tracking, and analyzing o
 
 ## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rakisha1302&bg_color=ffffff&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
-</p>
-
+![Contribution Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rakisha1302&bg_color=ffffff&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true)
 ---
 
 ## 🐍 Contribution Snake
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rakisha1302/rakisha1302/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake"/>
-</p>
-
-<!--
-To activate the contribution snake, configure the GitHub Actions
-workflow using the official project:
-https://github.com/Platane/snk
-
-The workflow must generate the SVG and publish it to the output branch.
--->
-
----
+![GitHub Contribution Snake](https://raw.githubusercontent.com/rakisha1302/rakisha1302/output/github-contribution-grid-snake.svg)
 
 ## 🤝 Connect With Me
 

@@ -177,7 +177,7 @@ The workflow must generate the SVG and publish it to the output branch.
     <img src="https://img.shields.io/badge/GitHub-Follow-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <!-- Replace with your actual LinkedIn profile URL -->
-  <a href="[YOUR_LINKEDIN_PROFILE_URL]">
+  <a href="[https://www.linkedin.com/in/rakisha-r-5b02b8392/]">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-F8BBD0?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:rakisha1302@gmail.com">
